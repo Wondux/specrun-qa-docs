@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpecRun QA — Privacy, Security & Support</title>
+    <style>
+      :root { color-scheme: light; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+        color: #111827;
+        background: #ffffff;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+      h1 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 8px; }
+      h2 { font-size: 16px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid rgba(0,0,0,0.08); }
+      p, li { font-size: 14px; color: #374151; }
+      .meta { font-size: 12px; color: #6b7280; margin-bottom: 32px; }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        font-size: 12px;
+        font-weight: 500;
+        color: #065f46;
+        background: #ecfdf5;
+        border: 1px solid #a7f3d0;
+        border-radius: 999px;
+        margin-bottom: 16px;
+      }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="badge">Runs on Atlassian · Zero External Egress</span>
+      <h1>SpecRun QA for Jira Cloud</h1>
+      <p class="meta">Privacy Policy, Data Security &amp; Support Documentation · Last updated December 2026</p>
+
+      <h2 id="privacy">Privacy Policy</h2>
+      <p>
+        SpecRun QA is built 100% on the <strong>Atlassian Forge</strong> platform using <strong>Atlassian Forge SQL</strong>.
+        Your test suites, test cases, execution logs, and Jira links never leave Atlassian's cloud infrastructure.
+      </p>
+      <ul>
+        <li><strong>No External Servers:</strong> SpecRun QA makes zero outbound network requests to vendor or third-party servers.</li>
+        <li><strong>No Tracking or Analytics SDKs:</strong> No third-party cookies, pixels, or telemetry scripts are loaded in the browser.</li>
+        <li><strong>Data Residency &amp; Deletion:</strong> All data is stored inside your Jira site's Atlassian-hosted Forge SQL database and follows Atlassian Cloud data residency and retention policies. Uninstalling the app removes access immediately; data deletion follows Atlassian Forge lifecycle policies.</li>
+        <li><strong>Permissions Used:</strong> Only <code>read:jira-work</code>, <code>write:jira-work</code> (to create and link Jira Bugs when explicitly triggered by a user), and <code>storage:app</code> (Atlassian Forge SQL).</li>
+      </ul>
+
+      <h2 id="terms">Terms of Use (EULA)</h2>
+      <p>
+        SpecRun QA is provided under the standard Atlassian Marketplace Terms of Use. During the initial Free release, use is free of charge without SLA guarantees. Paid editions, when offered, are billed exclusively through Atlassian Marketplace.
+      </p>
+
+      <h2 id="support">Support &amp; Feedback</h2>
+      <p>
+        Need help migrating from Xray or Zephyr, have a feature request, or want to report a bug?
+        Please submit an issue directly through our public <a href="https://github.com/Wondux/specrun-qa-docs/issues">Support &amp; Issue Tracker on GitHub</a>.
+      </p>
+      <p class="meta">
+        Note: Before switching to a paid commercial listing in Germany, add your § 5 DDG Imprint (Impressum) on this page.
+      </p>
+    </main>
+  </body>
+</html>
